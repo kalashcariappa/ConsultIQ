@@ -1,0 +1,18 @@
+# ConsultIQ dark navy theme: applies to every native Streamlit widget
+# (inputs, selectboxes, uploaders, tables, alerts). Custom HTML/CSS in app.py
+# builds the cards, badges and charts on top of this base.
+
+[theme]
+base = "dark"
+primaryColor = "#14B8A6"
+backgroundColor = "#070B14"
+secondaryBackgroundColor = "#0F172A"
+textColor = "#F8FAFC"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#0B1120"
+secondaryBackgroundColor = "#131C31"
+
+[client]
+toolbarMode = "minimal"
